@@ -27,7 +27,7 @@ class VeritabaniYoneticisi:
                     marka TEXT NOT NULL,
                     kategori TEXT NOT NULL,
                     fiyat REAL DEFAULT 0.0,
-                    sertifikali_mi INTEGER DEFAULT 1,
+                    sertifikali_mi INTEGER DEFAULT 0,
                     notlar TEXT,
                     gorsel_yolu TEXT,
                     alisveris_listesinde INTEGER DEFAULT 0,
