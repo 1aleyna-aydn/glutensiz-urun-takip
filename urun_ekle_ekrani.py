@@ -75,7 +75,7 @@ class UrunEkleEkrani(QWidget):
         fiyat_puan_satiri.addWidget(self.puan_combo, 1)
 
         self.sertifika_check = QCheckBox("Glutensiz Sertifikası / Çapraz Bulaşma Güvencesi Var")
-        self.sertifika_check.setChecked(True)
+        self.sertifika_check.setChecked(False)
 
         self.not_input = QTextEdit()
         self.not_input.setPlaceholderText("Ürün hakkında kişisel deneyim ve notlarınızı yazın...")
